@@ -1,0 +1,6 @@
+{
+  "name": "VEKTOR 3D",
+  "description": "Реалистичный 3D-симулятор вождения по бесконечному процедурному мегаполису с физическими шейдерами, динамической погодой, видом из салона, повреждениями, умным трафиком и торнадо.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
